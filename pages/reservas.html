@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas | Casa de Té</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+    <h1>Casa de Té</h1>
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="./pasteleria.html">Pastelería</a>
+        <a href="./blends-te.html">Blends de Té</a>
+        <a href="./eventos.html">Eventos</a>
+        <a href="./reservas.html">Reservas</a>
+    </nav>
+</header>
+
+<main>
+    <section class="reservas">
+  <h2>Reservas</h2>
+  <p class="reservas-sub">
+    Reservá tu mesa y viví la experiencia completa de nuestros blends.
+  </p>
+
+  <form class="reservas-form">
+    <div class="field">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="tu@email.com" required>
+    </div>
+
+    <div class="field">
+      <label for="fecha">Fecha</label>
+      <input type="date" id="fecha" required>
+    </div>
+
+    <div class="field">
+      <label for="hora">Hora</label>
+      <input type="time" id="hora" required>
+    </div>
+
+    <div class="field">
+      <label for="personas">Personas</label>
+      <select id="personas">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5+</option>
+      </select>
+    </div>
+
+    <div class="field full">
+      <label for="mensaje">Comentario</label>
+      <textarea id="mensaje" placeholder="Preferencias, alergias, ocasión especial…"></textarea>
+    </div>
+
+    <button type="submit">Reservar mesa</button>
+  </form>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Casa de Té - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
